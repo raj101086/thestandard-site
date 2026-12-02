@@ -7,6 +7,14 @@ img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1795657934/IMG_5518_csf
 img_alt: "The Sydney Cricket Ground during a Sheffield Shield match, Queensland v New South Wales"
 img_position: "50% 50%"
 featured: false
+instagram: |
+  With each ball being bowled, it slowly started coming back, and soon I was overwhelmed. I remembered the heartbreaking losses India had suffered on this ground, and the great moments it had given the team and individual players. Catching a Sydney Test meant getting up really early, because play started at 5 in the morning in India.
+
+  My brother and I have a name for a certain kind of place. On every trip there's one spot where you feel you've achieved something just by being there, and we call it achievement wali jagah. On this trip it was the SCG.
+
+  The SCG: Achievement Wali Jagah is on The Standard. Link in bio.
+
+  #scg #sydneycricketground #cricket #sachintendulkar #thestandard
 ---
 
 In August, when Josh told me to plan for a week in Australia, all I could think about was the visa, the flights and the wrecked sleep. Then my itinerary was finalised, I saw that my flight home was on Sunday evening, and I knew exactly what I'd be doing that morning. When Sunday came, I checked out of [the hotel in Mascot](/blog/sydney), left my luggage with the reception and went straight to the station. I'd thought about stopping at a café for breakfast on the way, but the excitement of reaching the SCG just wouldn't let me stop anywhere.
