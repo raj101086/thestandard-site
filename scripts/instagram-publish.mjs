@@ -5,8 +5,8 @@
 //
 // A post is only published if its frontmatter has an `instagram:` caption.
 // Optional frontmatter fields:
-//   instagram_aspect: "4:5" | "1:1" | "1.91:1"   (default "4:5"; all photos are cropped to this)
-//   instagram_max_photos: 4                      (default 10, Instagram's limit)
+//   instagram_aspect: "16:9" | "4:5" | "1:1" | "1.91:1"   (default "16:9"; all photos are cropped to this)
+//   instagram_max_photos: 4                      (default 1, the hero only; up to 10 makes a carousel)
 //   instagram_story: false                       (default true; posts the hero as a Story too)
 //
 // Environment:
@@ -19,7 +19,7 @@ import { readFileSync } from "node:fs";
 const GRAPH = process.env.IG_GRAPH_BASE || "https://graph.instagram.com/v23.0";
 const MAX_CAPTION = 2200;
 const MAX_HASHTAGS = 30;
-const ASPECTS = { "4:5": "4:5", "1:1": "1:1", "1.91:1": "1.91" };
+const ASPECTS = { "16:9": "16:9", "4:5": "4:5", "1:1": "1:1", "1.91:1": "1.91" };
 
 // ---------- frontmatter ----------
 
@@ -87,7 +87,7 @@ export function buildPlan(text, file = "") {
   const tags = caption.match(/#[\p{L}\p{N}_]+/gu) || [];
   if (tags.length > MAX_HASHTAGS) problems.push(`caption has ${tags.length} hashtags (max ${MAX_HASHTAGS})`);
 
-  const aspectKey = String(data.instagram_aspect || "4:5");
+  const aspectKey = String(data.instagram_aspect || "16:9");
   const ar = ASPECTS[aspectKey];
   if (!ar) problems.push(`instagram_aspect must be one of ${Object.keys(ASPECTS).join(", ")}`);
 
@@ -95,7 +95,7 @@ export function buildPlan(text, file = "") {
   if (data.img) sources.push(data.img);
   for (const im of body.matchAll(/!\[[^\]]*\]\(\s*(\S+?)\s*(?:"[^"]*")?\)/g)) sources.push(im[1]);
   const unique = [...new Set(sources)];
-  const max = Math.min(Number(data.instagram_max_photos) || 10, 10);
+  const max = Math.min(Number(data.instagram_max_photos) || 1, 10);
   const photos = unique.slice(0, max).map((u) => cloudinary(u, `c_fill,ar_${ar},g_auto,w_1080,f_jpg,q_auto`));
   if (!photos.length) problems.push("no images found (img or ![]() in the body)");
 
