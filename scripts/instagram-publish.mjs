@@ -99,11 +99,15 @@ export function buildPlan(text, file = "") {
   const photos = unique.slice(0, max).map((u) => cloudinary(u, `c_fill,ar_${ar},g_auto,w_1080,f_jpg,q_auto`));
   if (!photos.length) problems.push("no images found (img or ![]() in the body)");
 
-  const story = data.instagram_story === false || !data.img
-    ? null
-    : cloudinary(data.img, "c_pad,ar_9:16,w_1080,b_blurred:400:15,f_jpg,q_auto");
+  // Story candidates, best first. The first one Cloudinary serves as a JPEG is used.
+  const stories = data.instagram_story === false || !data.img
+    ? []
+    : [
+        cloudinary(data.img, "c_pad,w_1080,h_1920,b_blurred:400:15,f_jpg,q_auto"),
+        cloudinary(data.img, "c_pad,w_1080,h_1920,b_black,f_jpg,q_auto"),
+      ];
 
-  return { title: data.title, caption, photos, story, problems };
+  return { title: data.title, caption, photos, stories, problems };
 }
 
 // ---------- Graph API ----------
@@ -176,10 +180,20 @@ async function postStory(plan) {
 async function checkUrl(u) {
   try {
     const r = await fetch(u, { method: "HEAD" });
-    return `${r.status} ${r.headers.get("content-type") || ""}`;
+    const type = r.headers.get("content-type") || "";
+    return { ok: r.ok && type.startsWith("image/jpeg"), text: `${r.status} ${type}` };
   } catch (e) {
-    return `unreachable (${e.message})`;
+    return { ok: false, text: `unreachable (${e.message})` };
   }
+}
+
+async function pickStory(candidates) {
+  for (const u of candidates) {
+    const c = await checkUrl(u);
+    console.log(`  Story option: ${u}  -> ${c.text}`);
+    if (c.ok) return u;
+  }
+  return null;
 }
 
 // ---------- main ----------
@@ -217,11 +231,25 @@ async function main() {
     }
     console.log(`Title: ${plan.title}`);
     console.log(`Photos (${plan.photos.length}):`);
-    for (const p of plan.photos) console.log(`  ${p}${dry ? "  -> " + (await checkUrl(p)) : ""}`);
-    console.log(`Story: ${plan.story || "none"}${dry && plan.story ? "  -> " + (await checkUrl(plan.story)) : ""}`);
+    let badPhoto = false;
+    for (const p of plan.photos) {
+      const c = await checkUrl(p);
+      console.log(`  ${p}  -> ${c.text}`);
+      if (!c.ok) {
+        console.log("  This photo isn't reachable as a JPEG.");
+        badPhoto = true;
+      }
+    }
+    plan.story = plan.stories.length ? await pickStory(plan.stories) : null;
+    console.log(`Story: ${plan.story || (plan.stories.length ? "none worked, skipping the Story" : "off")}`);
     console.log(`Caption (${plan.caption.length} chars):\n${plan.caption}`);
+    if (badPhoto) {
+      console.log("\nNot posted: fix the photo link(s) above first.");
+      failed = true;
+      continue;
+    }
     if (dry) {
-      console.log("\nDry run: nothing was posted.");
+      console.log("\nDry run: nothing was posted. Everything checks out.");
       continue;
     }
     try {
