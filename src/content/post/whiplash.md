@@ -7,6 +7,14 @@ img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1795959210/IMG_5647_cjs
 img_alt: "Whiplash on the seat-back screen with dinner on the tray, on the flight home from Sydney"
 img_position: "50% 50%"
 featured: false
+instagram: |
+  I first watched Whiplash at 30. I watched it again on the flight home from Sydney, and this time the ending gave me a lump in my throat.
+
+  Andrew walks off the stage, and his father is there to hold him at his most vulnerable moment. It took me back to Jamshedpur. Every day there was a grind, and I've lost count of how many times I called my father to say I couldn't do this job anymore. Then one day I just quit. I took that decision on an impulse, and even then he stood by me.
+
+  Whiplash at 40 is on The Standard. Link in bio.
+
+  #whiplash #jksimmons #damienchazelle #filmreview #thestandard
 ---
 
 I first watched Whiplash around 2016, and I watched it again last week, on the flights from Sydney to Colombo and on to Mumbai, after a morning at [the SCG](/blog/sydney-cricket-ground). It's one of those films I can only watch in one sitting. Once it starts, I don't stop it.
