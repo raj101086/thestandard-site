@@ -1,16 +1,11 @@
 name: Post to Instagram
 
-# Runs when a NEW post file lands in src/content/post/ on main.
-# Edits to existing posts never trigger a post.
+# Runs only by hand: Actions tab -> Post to Instagram -> Run workflow.
+# Nothing ever posts automatically, so edit posts as often as you like.
 # Posts without an `instagram:` caption in their frontmatter are skipped.
-#
-# You can also run it by hand from the Actions tab ("Run workflow"),
-# with dry run on to see exactly what would be posted.
+# Leave "Dry run" ticked to see exactly what would be posted first.
 
 on:
-  push:
-    branches: [main]
-    paths: ["src/content/post/**.md"]
   workflow_dispatch:
     inputs:
       post:
@@ -30,32 +25,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Find new posts
+      - name: Find the post
         id: files
         env:
-          EVENT: ${{ github.event_name }}
           INPUT_POST: ${{ inputs.post }}
-          BEFORE: ${{ github.event.before }}
-          AFTER: ${{ github.sha }}
         run: |
-          if [ "$EVENT" = "workflow_dispatch" ]; then
-            name="$(basename "$INPUT_POST")"
-            case "$name" in *.md) ;; *) name="$name.md" ;; esac
-            list="src/content/post/$name"
-            [ -f "$list" ] || { echo "No such post: $list"; exit 1; }
-          elif [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-            list=""
-          else
-            list="$(git diff --name-only --diff-filter=A "$BEFORE" "$AFTER" -- 'src/content/post/*.md' | tr '\n' ' ')"
-          fi
-          echo "New posts: ${list:-none}"
+          name="$(basename "$INPUT_POST")"
+          case "$name" in *.md) ;; *) name="$name.md" ;; esac
+          list="src/content/post/$name"
+          [ -f "$list" ] || { echo "No such post: $list"; exit 1; }
           echo "list=$list" >> "$GITHUB_OUTPUT"
 
       - name: Publish
@@ -65,7 +48,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_GRAPH_BASE: https://graph.facebook.com/v23.0
           LIST: ${{ steps.files.outputs.list }}
-          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          DRY: ${{ inputs.dry_run }}
         run: |
           flag=""
           [ "$DRY" = "true" ] && flag="--dry-run"
