@@ -6,6 +6,16 @@ tags: ["Books"]
 img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1786964177/pexels-mlkbnl-7383500_xrl0t5.jpg"
 img_alt: "A book by Ursula K. Le Guin"
 featured: false
+instagram: |
+  The society doesn't have to tell you what to do. It only has to make you understand what happens if you don't.
+
+  Growing up in India I've watched collective expectation do exactly that. What to study, where to live, who to marry, whether to have children, what counts as respectable, what the extended family has already decided is best for you. Nobody says you must. You just know what follows if you don't.
+
+  The question the book left me with is how much of my own life was shaped by rules nobody ever bothered to write down.
+
+  On Ursula K. Le Guin's The Dispossessed. Full post on The Standard, link in bio.
+
+  #thedispossessed #ursulakleguin #bookstagram #sciencefiction #thestandard
 ---
 
 *"You can’t crush ideas by suppressing them. You can only crush them by ignoring them. By refusing to think, refusing to change."*
