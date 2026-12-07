@@ -6,6 +6,18 @@ tags: ["Music"]
 img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1787916817/a_minimal_graphic_typographic_image_on_a_dark_char_raofea.png"
 img_alt: "The Urdu word awargi, meaning wandering, in Nastaliq"
 featured: false
+instagram: |
+  Between 2010 and 2012, living alone in Jamshedpur, my taste spread out in three directions at once. Mornings were Lady Gaga, because I needed every bit of manufactured energy I could get before walking into that office. The evening commute was Eminem, which was the only thing that took the edge off the day. And at night, before sleeping, ghazals. Jagjit Singh and Ghulam Ali.
+
+  The day would finally close properly after a few of them, and I could sleep without dragging the job into bed with me.
+
+  Awargi. Wandering. There's nobody else to hold responsible for where I've ended up. I chose it, at every step. That's what awargi means to me. Not being lost so much as deciding to wander and accepting whatever comes with it.
+
+  Awargi is on The Standard. Link in bio.
+
+  #ghazal #jagjitsingh #ghulamali #urdupoetry #thestandard
+instagram_aspect: "1:1"
+instagram_fit: "pad"
 ---
 
 My dad and my mama both loved ghazals. There was a Jagjit Singh cassette in my mama's car stereo that seemed to be stuck in there permanently, and there was almost always one playing at his house as well. Jagjit and Chitra Singh had put out The Unforgettables in 1976, the album usually credited with moving ghazals out of the connoisseurs' corner and into ordinary houses, and by the 90s they had reached ours. I was a teenager by then and had no use for any of it. I kept asking him to buy new film-song cassettes instead, and I've wondered since what he made of those requests. Probably that I was a child, and that I'd come round to it eventually.
