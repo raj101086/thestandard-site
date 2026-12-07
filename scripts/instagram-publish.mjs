@@ -8,6 +8,7 @@
 //   instagram_aspect: "16:9" | "4:5" | "1:1" | "1.91:1"   (default "16:9"; all photos are cropped to this)
 //   instagram_max_photos: 4                      (default 1, the hero only; up to 10 makes a carousel)
 //   instagram_story: false                       (default true; posts the hero as a Story too)
+//   instagram_fit: "pad"                         (default "crop"; "pad" shows the whole image on a black background)
 //
 // Environment:
 //   IG_USER_ID       Instagram professional account ID
@@ -96,7 +97,12 @@ export function buildPlan(text, file = "") {
   for (const im of body.matchAll(/!\[[^\]]*\]\(\s*(\S+?)\s*(?:"[^"]*")?\)/g)) sources.push(im[1]);
   const unique = [...new Set(sources)];
   const max = Math.min(Number(data.instagram_max_photos) || 1, 10);
-  const photos = unique.slice(0, max).map((u) => cloudinary(u, `c_fill,ar_${ar},g_auto,w_1080,f_jpg,q_auto`));
+  const fit = String(data.instagram_fit || "crop");
+  if (!["crop", "pad"].includes(fit)) problems.push('instagram_fit must be "crop" or "pad"');
+  const transform = fit === "pad"
+    ? `c_pad,ar_${ar},w_1080,b_black,f_jpg,q_auto`
+    : `c_fill,ar_${ar},g_auto,w_1080,f_jpg,q_auto`;
+  const photos = unique.slice(0, max).map((u) => cloudinary(u, transform));
   if (!photos.length) problems.push("no images found (img or ![]() in the body)");
 
   // Story candidates, best first. The first one Cloudinary serves as a JPEG is used.
