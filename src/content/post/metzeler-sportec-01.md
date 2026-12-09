@@ -36,4 +36,4 @@ We rode back to my society on the Activa the same way, and the helper had the wh
 
 I took her out for a short spin around the society, checked that the rear brake was working as it should, and everything felt fine. I paid him, thanked him, and then took Snowpiercer straight to the wash. After a deep clean, she was ready to attack the roads once again.
 
-Her first proper ride was to Mapro for strawberry cream, and that one gets a post of its own.
+Her first proper ride was to [Mapro for strawberry cream](/blog/strawberry-cream-mapro), and that one gets a post of its own.
