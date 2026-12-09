@@ -8,13 +8,17 @@ img_alt: "Snowpiercer, my white Triumph Street Triple, parked by a lake off the 
 img_position: "50% 50%"
 featured: false
 instagram: |
-  From Satara to Pune I felt like I was in a trance. At one point the bike was at 10,000 rpm, the triple was roaring, and in my helmet an Atif Aslam song came on, Hum Kis Gali Ja Rahe Hain, one I used to listen to while riding to college. The speed, the roar and Atif came together, and I was teary-eyed. I don't know whether it was a dream fulfilled or nostalgia.
+  Every Friday evening I'm confused about where to ride next. This time my sister made the decision for me, asking if I could bring strawberries home to Bhilai. It was strawberry season, so less than 24 hours after Snowpiercer got her new rear tyre, I was on my way to Mapro Garden in Panchgani.
 
-  By the time the song ended I had goosebumps, and I pulled over to let the adrenaline settle.
+  Pune to Purandar, Shirwal, Wai and up to Panchgani, which turned out to be packed for India Bike Week. Harleys, Kawasakis, Triumphs, KTMs, Royal Enfields, vintage to modern. A biker's heaven, and for the rest of the town, I'm guessing, two days of hell.
+
+  The strawberry cream was decadent, same as the last three years: strawberry ice cream at the bottom, fresh strawberries and sorbet in the middle, cream on top. On the way back I took a detour to Kaas, got lost, crossed a roadblock and found myself on a plateau that looked like a savanna.
+
+  And from Satara to Pune, with the bike at 10,000 rpm and the triple roaring, I finally understood what Carroll Shelby means in Ford v Ferrari when he says that at 7,000 rpm "all that's left is a body moving through space and time."
 
   300 km for a Strawberry Cream is on The Standard. Link in bio.
 
-  #mapro #panchgani #triumphstreettriple #motorcycleindia #thestandard
+  #mapro #panchgani #indiabikeweek #triumphstreettriple #thestandard
 ---
 
 Every Friday evening I'm confused about where to ride next, and this Friday was no different. I was still pondering it when my sister messaged me, asking if I could bring strawberries when I fly home to Bhilai next week. That led me to tell her how good the strawberries are around Mahabaleshwar, and that's when it struck me. It was already strawberry season, so why not go and have the famous strawberry cream at Mapro Garden in Panchgani? Snowpiercer had [her new rear tyre](/blog/metzeler-sportec-01) on and a fresh wash, and less than 24 hours after the fitting, I was on my way with only one thing on my mind.
