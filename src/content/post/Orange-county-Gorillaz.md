@@ -7,6 +7,16 @@ img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1789898657/IMG_0003_c46
 img_alt: "A phone in an orange case resting on my knee at Coimbatore airport, playing Orange County by Gorillaz"
 img_position: "center"
 featured: false
+instagram: |
+  A notification came up on my phone in January. It was the video for The Hardest Thing / Orange County, and I was gone inside the first minute.
+
+  Eleven months later it's my most-played song of the year, and the happiest sad song Gorillaz have made. Things are undeniably sad in it, but it keeps going anyway, whistling, telling you there'll be brighter days.
+
+  I wrote about it at Coimbatore airport, waiting on a flight home with it on repeat. It's a song about saying goodbye to people you love, and I was listening to it on the way to see mine.
+
+  Orange County is on The Standard. Link in bio.
+
+  #gorillaz #orangecounty #damonalbarn #themountain #thestandard
 ---
  
 A notification came up on my phone in January. I keep notifications on for about four or five YouTube channels and nothing else, which is as much of a relationship as I want with that app. Tom Scott, Beard Meats Food, Spiceler, Gorillaz. This one was Gorillaz, and I clicked it immediately.
