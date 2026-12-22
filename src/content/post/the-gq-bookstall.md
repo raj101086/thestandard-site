@@ -8,11 +8,11 @@ img_alt: "My Tissot Couturier chronograph in black and white, three sub-dials on
 img_position: "45% 45%"
 featured: false
 instagram: |
-  Between 2010 and 2012 I passed a small bookstall in Sonari, Jamshedpur, twice a day. If a new magazine had come in, the old man who ran it would tell me as I walked back in the evening. That's where GQ showed me Swiss watches I couldn't afford.
+  Every evening in Jamshedpur I walked home past a small bookstall with a parcel dinner in my hand. If the new GQ had come in, the old man who ran it would tell me.
 
-  In July 2013 I bought my first, a Tissot Couturier. It came down to two Tissots, and I took this one because it was a chronograph. A black dial with three small sub-dials, just like the Speedmaster.
+  GQ's where I first saw an Omega, in a double-page spread with Daniel Craig, and where my love for watches started.
 
-  I never got to say goodbye to the old man. I wonder if the stall is still there.
+  Three years later, in Bhilai, I bought my first Swiss watch, a Tissot Couturier. I picked it over another Tissot because it looked like my grail watch, the Omega Speedmaster.
 
   A Bookstall in Jamshedpur and My First Swiss Watch is on The Standard. Link in bio.
 
