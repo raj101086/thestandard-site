@@ -13,15 +13,20 @@ export interface Props {
 
 const {
   title,
-  description,
+  description = "The Standard is a personal editorial journal from Pune, India, by Raj Pillay: motorcycles, books, films, music, watches, coffee and travel.",
   keywords = "",
-  url = siteConfig.url,
+  url = new URL(Astro.url.pathname, siteConfig.url).href.replace(/\/$/, ''),
   ogImage = "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1780458816/og_ba4v2a.png",
   ogType = "website",
-  twitterHandle = siteConfig.social.twitterName || '',
+  twitterHandle = '',
 } = Astro.props;
 
-const fullTitle = title ? `${title} — The Standard` : "The Standard";
+// Some pages already include the site name in their title, so don't add it twice
+const fullTitle = !title
+  ? "The Standard"
+  : title.includes("The Standard")
+    ? title
+    : `${title} — The Standard`;
 ---
 
 <meta charset="UTF-8" />
@@ -47,5 +52,5 @@ const fullTitle = title ? `${title} — The Standard` : "The Standard";
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImage} />
-<meta name="twitter:site" content={twitterHandle} />
-<meta name="twitter:creator" content={twitterHandle} />
+{twitterHandle && <meta name="twitter:site" content={twitterHandle} />}
+{twitterHandle && <meta name="twitter:creator" content={twitterHandle} />}
