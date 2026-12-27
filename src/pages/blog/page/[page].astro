@@ -22,7 +22,7 @@ const { page } = Astro.props;
 const currentPage = parseInt(page);
 ---
 
-<Layout title="The Standard">
+<Layout title={`All Posts, Page ${currentPage}`}>
 
   <Ticker />
 
