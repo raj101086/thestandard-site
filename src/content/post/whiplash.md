@@ -3,7 +3,7 @@ title: "Whiplash at 40"
 description: "Whiplash (2014), first at 30 and again at 40: J.K. Simmons' Fletcher, the Jamshedpur boss I walked out on, and my father in my corner."
 publishDate: 2026-11-30
 tags: ["Film & Series"]
-img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1795959210/IMG_5647_cjsrg3.jpg"
+img: "https://res.cloudinary.com/dpsbm1jkq/image/upload/v1798692620/IMG_5647_cjsrg3.jpg"
 img_alt: "Whiplash on the seat-back screen with dinner on the tray, on the flight home from Sydney"
 img_position: "50% 50%"
 featured: false
