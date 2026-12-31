@@ -24,7 +24,7 @@ For all my flaws, I always thought of him as a better version of me. Kinder, wis
 
 The last time I saw him was in Bhilai in February 2021. I was returning the keys to his car, which I had borrowed for a couple of days. We hugged, said we'd meet soon — he had just quit his job in Chennai and was moving back to Bhilai to start something of his own. Two months later, in April, he was gone.
 
-People remember someone by different things. Whenever I hear an old Dev Anand song I think of [my grandmother](/blog/sambar), sitting somewhere, singing along to her favourite actor. She's been gone for twenty-five years but that memory is still there, clear as anything.
+People remember someone by different things. Whenever I hear an old Dev Anand song I think of [my grandmother](/blog/sambar), sitting somewhere, singing along to her favourite actor. She's been gone for twenty-four years but that memory is still there, clear as anything.
 
 Whenever I hear Bachpan, I remember Dhruva. College group studies the night before an exam, panicking once it was over about whether we'd passed. Cricket matches that had no particular end. Planning for the future. Travelling. Playing PlayStation. All of it comes back.
 

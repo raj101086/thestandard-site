@@ -12,7 +12,7 @@ instagram: |
 
   I'd been going there since class 6, and it was years before I learnt his name. For me he'll always be KG bhaiya.
 
-  I spent hours sitting on the curb next to his desk, talking about things I couldn't talk about at home. He just listened.
+  I spent hours sitting on the low wall next to his desk, talking about things I couldn't talk about at home. He just listened.
 
   The Man at Kitab Ghar is on The Standard. Link in bio.
 
@@ -33,19 +33,19 @@ The obsession got to the point where even my father gave me one of his Parkers. 
 
 All those trips meant I saw a lot of the man behind the desk, but for a long time I knew nothing about him. Nobody did. Everyone asked who he was, but he was a man of few words. Ask him the price of a pen and he'd tell you in a breath. Ask him anything personal and he had a beautiful way of getting out of it, which was new to people in a small city where everybody knew everybody. So I called him KG bhaiya, K and G for Kitab Ghar. It took years to find out even the basics: that he had a family, that he lived in one of the sectors, and that the man selling us pens and ABCD charts had done his MPhil.
 
-He may not have talked about himself, but he let the rest of us talk. Kitab Ghar was one of the few places where I could go and say the things I couldn't say at home. He was always busy, wrapping something, calculating, or writing down what people had asked for, but he was attentive when you needed him to be. He was never patronising. He'd just listen. Looking back, I spent so much time sitting on the curb next to his desk, chit-chatting about whatever was on my mind, and I'd go home in a better state than I'd come in. Therapists nowadays charge a lot for what he did for us for free.
+He may not have talked about himself, but he let the rest of us talk. Kitab Ghar was one of the few places where I could go and say the things I couldn't say at home. He was always busy, wrapping something, calculating, or writing down what people had asked for, but he was attentive when you needed him to be. He was never patronising. He'd just listen. Looking back, I spent so much time on the low concrete wall next to his desk, just wide enough to sit on, chit-chatting about whatever was on my mind, and I'd go home in a better state than I'd come in. Therapists nowadays charge a lot for what he did for us for free.
 
-In class 8 my big worry was the board exams. I was at the middle school in Sector 10, and I'd only get into the Senior Secondary School there, SSS 10, if I scored good marks. I didn't know if I would, but I did. I think it was 79%, and it got me a seat in section 9B. Then class 9 turned out to be tough, so I was back on the curb, venting about that.
+In class 8 my big worry was the board exams. I was at the middle school in Sector 10, and I'd only get into the Senior Secondary School there, SSS 10, if I scored good marks. I didn't know if I would, but I did. I think it was 79%, and it got me a seat in section 9B. Then class 9 turned out to be tough, so I was back on the wall, venting about that.
 
 Few things stay hidden in smaller cities, and my mother knew where I went with all of it. Sometime in those teenage years, without telling me, she went to the shop to talk to him. He listens to you the most, she told him, make him understand.
 
-In class 10 I sat on that same curb, on the verge of tears, because I thought I might not score well in the boards. There was [a CD player](/blog/the-cd-player) riding on those marks, and in the end I got both.
+In class 10 I sat on that same wall, on the verge of tears, because I thought I might not score well in the boards. There was [a CD player](/blog/the-cd-player) riding on those marks, and in the end I got both.
 
 The following year I went to see him for a very different reason. It was February 2003, I was in the middle of my class 11 exams, and my grandmother had passed away. I was there to give him the card that told people she was gone and invited them to lunch at our home. I think that was when I finally learnt his name, but for me he'll always be KG bhaiya. I'd fallen apart a number of times since she died, but he took the news normally. Adults have a way of reacting that children never understand.
 
 Every boy becomes a man at some point. I think I became one between those two visits, from nearly crying over whether my marks would be good enough for a CD player to telling him that my grandmother was dead.
 
-I wasn't the only one on that curb. The neighbourhood was full of clueless students trying to crack the system, and Kitab Ghar was what we had in common. We didn't always end up there at the same time, because of school and tuitions, but we all went, and he knew what each of us was going through. This is my story of KG bhaiya. Many others from the same few streets would tell you a different version of it. And I'm sure there are thousands of KG bhaiyas around India. If you found yours, I wish you a happy life, I guess.
+I wasn't the only one on that wall. The neighbourhood was full of clueless students trying to crack the system, and Kitab Ghar was what we had in common. We didn't always end up there at the same time, because of school and tuitions, but we all went, and he knew what each of us was going through. This is my story of KG bhaiya. Many others from the same few streets would tell you a different version of it. And I'm sure there are thousands of KG bhaiyas around India. If you found yours, I wish you a happy life, I guess.
 
 I went less often as I became less studious, though I still turned up every few months. The pens went quiet for a few years as well, but they came back. When I returned to Bhilai from Jamshedpur in 2012 I took up fountain pens again, and in 2014 I started journalling, on and off. The boy with two full pen stands hadn't gone anywhere.
 
@@ -57,4 +57,4 @@ He never shows much of what he's feeling. I didn't have a word for it as a boy, 
 
 He was happy when I saw him, even though the shop wasn't doing the business it should. Almost everything on those walls can be ordered on a phone now. [The bookstall in Sector 10](/blog/the-gq-bookstall) has already closed, but Kitab Ghar is still there in its corner, and I hope it always stays.
 
-He fixed a lot of clueless guys on that curb, and I was one of them. All we ever paid him for was the stationery, but a lot of the credit for where I am today goes to KG bhaiya. I was lucky to find mine.
+He fixed a lot of clueless guys on that low wall, and I was one of them. All we ever paid him for was the stationery, but a lot of the credit for where I am today goes to KG bhaiya. I was lucky to find mine.
